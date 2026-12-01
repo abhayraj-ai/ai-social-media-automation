@@ -221,3 +221,15 @@ docker compose -f docker/docker-compose.yml --project-directory . up --build
 - Keep Clerk keys scoped by environment.
 - Keep social platform credentials encrypted or in server-only storage; never expose them as `NEXT_PUBLIC_` values.
 - Configure Stripe webhooks to point to `/api/stripe/webhooks` on the deployed Vercel URL.
+
+## Contributing
+
+Contributions are welcome. See [CONTRIBUTING.md](CONTRIBUTING.md) for setup, checks and the pull request workflow, and [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md) for community guidelines.
+
+## Security
+
+Please report vulnerabilities privately as described in [SECURITY.md](SECURITY.md).
+
+## License
+
+MIT. See [LICENSE](LICENSE).
