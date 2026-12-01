@@ -81,3 +81,8 @@ docker-compose.override.yml
 *.tfplan
 *.auto.tfvars
 .vercel/
+
+# Added by repository standards
+*.pyc
+node_modules/
+.venv/
